@@ -1,0 +1,6 @@
+*.vvp
+*.out
+*.vcd
+*.log
+*.tmp
+.vscode/
