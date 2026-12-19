@@ -1,5 +1,3 @@
-module and_gate(
-    input a , input b, output y
-);
- assign y = a&b;
+module gate(input a , input b, output y);
+assign y = a&b; //performs the AND operation on a and b and assigns the result to y
 endmodule
